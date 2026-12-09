@@ -20,8 +20,9 @@ let package = Package(
   name: "GoogleRidesharingDriver", platforms: [.iOS(.v16)],
   products: [.library(name: "GoogleRidesharingDriver", targets: ["GoogleRidesharingDriverTarget"])],
   dependencies: [
-    .package(url: "https://github.com/googlemaps/ios-navigation-sdk", .upToNextMinor(from: "11.1.1")),
-    .package(url: "https://github.com/googlemaps/ios-maps-sdk", .upToNextMinor(from: "11.1.1"))
+    .package(
+      url: "https://github.com/googlemaps/ios-navigation-sdk", .upToNextMinor(from: "11.1.1")),
+    .package(url: "https://github.com/googlemaps/ios-maps-sdk", .upToNextMinor(from: "11.1.1")),
   ],
   targets: [
     .binaryTarget(
